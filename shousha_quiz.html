@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اختبار شوشا الصغير! ✨</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+        .quiz-container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            max-width: 500px;
+            width: 100%;
+        }
+        h1 {
+            color: #4a4a4a;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 24px;
+        }
+        .question {
+            margin-top: 25px;
+            margin-bottom: 12px;
+            font-weight: bold;
+            color: #333;
+            font-size: 16px;
+            border-right: 4px solid #6c5ce7;
+            padding-right: 8px;
+        }
+        .options {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .options li {
+            margin-bottom: 10px;
+            background: #f8f9fa;
+            padding: 10px;
+            border-radius: 8px;
+            transition: background 0.2s;
+        }
+        .options li:hover {
+            background: #f1f2f6;
+        }
+        label {
+            cursor: pointer;
+            display: block;
+            width: 100%;
+        }
+        input[type="radio"] {
+            margin-left: 10px;
+            transform: scale(1.1);
+        }
+        button {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            background-color: #6c5ce7;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 30px;
+            transition: background 0.3s, transform 0.1s;
+        }
+        button:hover {
+            background-color: #5b4cc4;
+        }
+        button:active {
+            transform: scale(0.98);
+        }
+        #result {
+            margin-top: 25px;
+            font-size: 18px;
+            text-align: center;
+            font-weight: bold;
+            line-height: 1.6;
+            padding: 15px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="quiz-container">
+    <h1>اختبر معرفتك بـ شوشا! 🌸</h1>
+    
+    <div id="quiz-form">
+        <!-- 1. عيد الميلاد -->
+        <div class="question">1. متى عيد ميلادي؟</div>
+        <ul class="options">
+            <li><label><input type="radio" name="q1" value="A"> 1 يناير 2010</label></li>
+            <li><label><input type="radio" name="q1" value="B"> 5 مايو 2009</label></li>
+        </ul>
+
+        <!-- 2. الأكلة المفضلة -->
+        <div class="question">2. إيه أكتر أكلة بحبها?</div>
+        <ul class="options">
+            <li><label><input type="radio" name="q2" value="A"> بيتزا</label></li>
+            <li><label><input type="radio" name="q2" value="B"> مكرونة بشاميل</label></li>
+        </ul>
+
+        <!-- 3. اللون المفضل -->
+        <div class="question">3. لوني المفضل هو:</div>
+        <ul class="options">
+            <li><label><input type="radio" name="q3" value="A"> لافندر</label></li>
+            <li><label><input type="radio" name="q3" value="B"> روز</label></li>
+        </ul>
+
+        <!-- 4. المشروب المفضل -->
+        <div class="question">4. مشروبي المفضل هو:</div>
+        <ul class="options">
+            <li><label><input type="radio" name="q4" value="A"> مانجو</label></li>
+            <li><label><input type="radio" name="q4" value="B"> موز بلبن</label></li>
+        </ul>
+
+        <!-- 5. المادة المفضلة -->
+        <div class="question">5. مادتي المفضلة هي:</div>
+        <ul class="options">
+            <li><label><input type="radio" name="q5" value="A"> الرياضة</label></li>
+            <li><label><input type="radio" name="q5" value="B"> الإنجليزي</label></li>
+        </ul>
+
+        <!-- 6. الفاكهة المفضلة -->
+        <div class="question">6. فاكهتي المفضلة هي:</div>
+        <ul class="options">
+            <li><label><input type="radio" name="q6" value="A"> فراولة</label></li>
+            <li><label><input type="radio" name="q6" value="B"> موز</label></li>
+        </ul>
+
+        <!-- 7. المشروب الغازي -->
+        <div class="question">7. مشروبي الغازي المفضل هو:</div>
+        <ul class="options">
+            <li><label><input type="radio" name="q7" value="A"> شويبس رمان</label></li>
+            <li><label><input type="radio" name="q7" value="B"> كولا</label></li>
+        </ul>
+
+        <!-- 8. المكان المفضل -->
+        <div class="question">8. مكاني المفضل هو:</div>
+        <ul class="options">
+            <li><label><input type="radio" name="q8" value="A"> المكتبة</label></li>
+            <li><label><input type="radio" name="q8" value="B"> النادي</label></li>
+        </ul>
+
+        <!-- 9. بلد الأحلام -->
+        <div class="question">9. بلد أحلامي هي:</div>
+        <ul class="options">
+            <li><label><input type="radio" name="q9" value="A"> باريس ولندن</label></li>
+            <li><label><input type="radio" name="q9" value="B"> موناكو ونيويورك</label></li>
+        </ul>
+
+        <button onclick="checkAnswers()">شوف النتيجة! 🎉</button>
+    </div>
+
+    <div id="result"></div>
+</div>
+
+<script>
+function checkAnswers() {
+    let score = 0;
+    const totalQuestions = 9;
+    
+    let q1 = document.querySelector('input[name="q1"]:checked');
+    let q2 = document.querySelector('input[name="q2"]:checked');
+    let q3 = document.querySelector('input[name="q3"]:checked');
+    let q4 = document.querySelector('input[name="q4"]:checked');
+    let q5 = document.querySelector('input[name="q5"]:checked');
+    let q6 = document.querySelector('input[name="q6"]:checked');
+    let q7 = document.querySelector('input[name="q7"]:checked');
+    let q8 = document.querySelector('input[name="q8"]:checked');
+    let q9 = document.querySelector('input[name="q9"]:checked');
+    
+    let resultDiv = document.getElementById('result');
+    
+    if (!q1 || !q2 || !q3 || !q4 || !q5 || !q6 || !q7 || !q8 || !q9) {
+        resultDiv.innerHTML = "يا عم جاوب على الـ 9 أسئلة كلهم الأول! 😂";
+        resultDiv.style.color = "#e67e22";
+        resultDiv.style.backgroundColor = "#fff3cd";
+        return;
+    }
+    
+    if (q1.value === "A") score++;
+    if (q2.value === "B") score++;
+    if (q3.value === "A") score++;
+    if (q4.value === "B") score++;
+    if (q5.value === "A") score++;
+    if (q6.value === "B") score++;
+    if (q7.value === "A") score++;
+    if (q8.value === "A") score++;
+    if (q9.value === "B") score++;
+    
+    if (score === totalQuestions) {
+        resultDiv.innerHTML = `درجتك هي ${score} من ${totalQuestions}.. إنت حافظني صم وتستاهل هدية! 😍 طير من الفرحة ✨`;
+        resultDiv.style.color = "#2ecc71";
+        resultDiv.style.backgroundColor = "#d4edda";
+    } else if (score >= 5) {
+        resultDiv.innerHTML = `درجتك هي ${score} من ${totalQuestions}.. مش بطال، عارف عني حاجات وحاجات لا! 😉`;
+        resultDiv.style.color = "#3498db";
+        resultDiv.style.backgroundColor = "#cce5ff";
+    } else {
+        resultDiv.innerHTML = `درجتك هي ${score} من ${totalQuestions}.. إنت محتاج تقعد معايا وتعرفني من أول وجديد! 🧐😂`;
+        resultDiv.style.color = "#e74c3c";
+        resultDiv.style.backgroundColor = "#f8d7da";
+    }
+}
+</script>
+
+</body>
+</html>
